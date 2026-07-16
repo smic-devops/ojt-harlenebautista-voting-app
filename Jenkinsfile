@@ -2,7 +2,7 @@
 
 def gitbranch = env.BRANCH_NAME
 
-ojtharlenebautista(
+ojtHarleneBautistaPipeline(
     gitbranch: gitbranch,
     project_name: "ojt-harlenebautista-voting-app"
 )
